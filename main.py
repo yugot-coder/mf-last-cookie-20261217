@@ -12,6 +12,8 @@ LINE = (
 
 
 def main() -> None:
+    # The excuse lands in three beats: label, confession, timing.
+    assert len(LINE) <= 120
     print(LINE)
 
 
